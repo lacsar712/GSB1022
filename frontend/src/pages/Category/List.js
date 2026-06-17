@@ -162,7 +162,7 @@ const CategoryList = () => {
                       <td style={{ color: 'var(--text-secondary)' }}>
                         {cat.description || '-'}
                       </td>
-                      <td>{cat.influencers_count || 0}</td>
+                      <td>{cat.influencer_count || 0}</td>
                       <td>
                         <div style={{ display: 'flex', gap: '8px' }}>
                           <button 
@@ -175,8 +175,8 @@ const CategoryList = () => {
                             className="btn btn-ghost btn-sm"
                             style={{ color: 'var(--error-color)' }}
                             onClick={() => setDeleteId(cat.id)}
-                            disabled={cat.influencers_count > 0}
-                            title={cat.influencers_count > 0 ? "无法删除：该分类下有Influencer" : "删除"}
+                            disabled={cat.influencer_count > 0}
+                            title={cat.influencer_count > 0 ? "无法删除：该分类下有Influencer" : "删除"}
                           >
                             删除
                           </button>
